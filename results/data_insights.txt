@@ -1,0 +1,41 @@
+
+CIFAR-10 DATASET CHARACTERISTICS:
+
+1. DATASET SIZE:
+   - Training: 50,000 images
+   - Test: 10,000 images
+   - Total: 60,000 images
+
+2. IMAGE PROPERTIES:
+   - Size: 32 × 32 pixels (small!)
+   - Channels: 3 (RGB color)
+   - Format: Tensor [3, 32, 32]
+   - Pixel range: 0.0 to 1.0 (normalized)
+
+3. CLASSES:
+   - Number: 10 classes
+   - Names: airplane, automobile, bird, cat, deer, dog, frog, horse, ship, truck
+   - Distribution: Balanced (5,000 per class in train, 1,000 in test)
+
+4. PIXEL STATISTICS:
+   - Red channel:   Mean = 0.4932, Std = 0.2472
+   - Green channel: Mean = 0.4879, Std = 0.2435
+   - Blue channel:  Mean = 0.4529, Std = 0.2627
+
+5. CHALLENGE:
+   - Small images (32×32) = less detail
+   - Similar classes (cat vs dog, automobile vs truck)
+   - Real-world variation (angles, lighting, occlusion)
+   - Low resolution = harder than high-res images
+
+6. BATCHING:
+   - Batch size: 128
+   - Training batches: 391
+   - Test batches: 79
+   - Using: cpu
+
+NEXT STEPS:
+- Build custom CNN from scratch (Notebook 02)
+- Train and evaluate baseline model
+- Expected accuracy: 65-70% for custom CNN
+- Then improve with transfer learning (90%+ accuracy)

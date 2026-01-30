@@ -1,0 +1,26 @@
+
+CUSTOM CNN RESULTS
+
+Architecture:
+- 3 Convolutional blocks (32 -> 64 -> 128 filters)
+- BatchNorm + ReLU + MaxPool
+- 2 Fully connected layers (256 -> 10)
+- Dropout (0.5)
+- Total parameters: 620,810
+
+Training:
+- Epochs: 20
+- Batch size: 128
+- Optimizer: Adam (lr=0.001)
+- Time: 21.13 minutes
+
+Performance:
+- Best test accuracy: 80.64%
+- Final test accuracy: 80.64%
+
+Files Saved:
+- models/custom_cnn_best.pth
+- results/custom_cnn_training.png
+
+Next: Notebook 03 - Transfer Learning with ResNet50
+Expected: 85-95% accuracy!
